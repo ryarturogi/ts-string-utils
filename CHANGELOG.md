@@ -2,7 +2,7 @@
 
 This project follows [Semantic Versioning](https://semver.org).
 
-## [2.0.0] - Unreleased
+## [2.0.0] - 2026-12-25
 
 [MIGRATION.md](MIGRATION.md) explains each change with its replacement.
 
